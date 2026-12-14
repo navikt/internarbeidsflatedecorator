@@ -48,10 +48,7 @@ const Decorator: React.FC<PropsWithChildren<DecoratorProps>> = (props) => {
         slik at de rendres inni shadow-roten og får med seg stilene fra adoptedStyleSheets. */
     <Provider rootElement={props.shadowRoot as unknown as HTMLElement}>
       <div className="dekorator">
-        <div
-          className="dekorator"
-          data-theme="internarbeidsflatedecorator-theme"
-        >
+        <div className="dekorator dark">
           <header ref={ref} className="dr:font-arial dr:text-white">
             <Banner />
             <Menu />

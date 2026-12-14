@@ -46,7 +46,6 @@ const SearchArea: React.FC = () => {
 
   return (
     <form
-      data-theme="dark"
       role="search"
       onSubmit={(e) => {
         e.preventDefault();

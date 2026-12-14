@@ -31,23 +31,3 @@
     margin: auto;
   }
 }
-
-[data-theme='internarbeidsflatedecorator-theme'] {
-  --ac-select-bg: var(--a-gray-900);
-  --ac-select-text: #fff;
-  --ac-select-border: var(--a-gray-500);
-  --ac-select-hover-border: var(--a-orange-500);
-  --ac-select-active-border: var(--a-orange-500);
-
-  --ac-textfield-border: var(--a-gray-500);
-  --ac-textfield-hover-border: var(--a-orange-500);
-  --ac-textfield-active-border: var(--a-orange-500);
-
-  --ac-search-button-border: var(--a-gray-500);
-  --ac-search-button-border-hover: var(--a-orange-500);
-
-  --a-text-default: #fff;
-  --ac-textfield-placeholder: var(--a-gray-500);
-  --ac-button-tertiary-neutral-text: var(--a-gray-900);
-  --a-shadow-focus-inverted: 0 0 0 3px var(--a-orange-500);
-}

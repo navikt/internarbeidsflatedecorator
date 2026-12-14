@@ -20,7 +20,7 @@ const LandingPage: React.FC<AppProps> = (props) => {
   return (
     <div
       className={classNames(
-        'dekorator',
+        'dekorator dark',
         'dr:text-white dr:font-arial dr:bg-background',
         'dr:min-h-screen',
         'dr:flex',
@@ -28,7 +28,6 @@ const LandingPage: React.FC<AppProps> = (props) => {
         'dr:items-center',
         'dr:pt-10',
       )}
-      data-theme="internarbeidsflatedecorator-theme"
     >
       <Heading className="dr:pb-3" size={'large'}>
         Modia
